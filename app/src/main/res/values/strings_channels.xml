@@ -1,0 +1,20 @@
+<resources>
+    <string name="channels_title">Channel Analysis</string>
+
+    <string name="channels_empty_title">No scan data yet</string>
+    <string name="channels_empty_body">Waiting for the first Wi-Fi scan. Make sure Wi-Fi and location are enabled.</string>
+
+    <string name="channels_2_4_header">2.4 GHz congestion</string>
+    <string name="channels_2_4_axis_hint">Bar height = weighted interference · number = access points on channel</string>
+
+    <string name="channels_recommendation_title">Least congested: channel %1$d</string>
+    <string name="channels_recommendation_reason">Lowest interference among the non-overlapping channels 1, 6 and 11 (%1$d overlapping AP(s)).</string>
+    <string name="channels_recommendation_none">Not enough 2.4 GHz data to recommend a channel yet.</string>
+
+    <string name="channels_5_header">5 GHz occupancy</string>
+    <string name="channels_5_empty">No 5 GHz networks visible.</string>
+    <string name="channels_5_channel_label">Channel %1$d</string>
+    <string name="channels_5_ap_count">%1$d AP(s)</string>
+    <string name="channels_5_strongest">%1$s · %2$d dBm</string>
+
+</resources>

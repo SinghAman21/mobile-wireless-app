@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Mapper</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_channels">Channels</string>
+    <string name="tab_surveys">Surveys</string>
+
+    <string name="permission_title">Location permission needed</string>
+    <string name="permission_rationale">Android requires the Location permission to read Wi-Fi scan results, because nearby network names can reveal your location. WiFi Mapper uses this data only on your device and never uploads anything.</string>
+    <string name="permission_grant">Grant permission</string>
+    <string name="permission_denied_message">Wi-Fi scanning is unavailable without the Location permission. You can grant it from system Settings.</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="location_services_off">Location services are turned off. Android hides Wi-Fi scan results until location is enabled.</string>
+</resources>

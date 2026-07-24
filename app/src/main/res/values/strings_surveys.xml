@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surveys list -->
+    <string name="surveys_title">Surveys</string>
+    <string name="surveys_empty">No surveys yet. Tap + to create your first heatmap survey.</string>
+    <string name="surveys_new_fab">New survey</string>
+    <string name="surveys_created_at">Created %1$s</string>
+    <string name="surveys_delete">Delete</string>
+    <string name="surveys_delete_title">Delete survey?</string>
+    <string name="surveys_delete_message">This will permanently remove \"%1$s\" and all its sample points.</string>
+
+    <!-- New survey dialog -->
+    <string name="survey_dialog_title">New survey</string>
+    <string name="survey_name_label">Name</string>
+    <string name="survey_target_label">Target network</string>
+    <string name="survey_target_pick">Pick a visible network</string>
+    <string name="survey_target_none">None (strongest overall)</string>
+    <string name="survey_background_pick">Choose background image</string>
+    <string name="survey_background_chosen">Background image selected</string>
+    <string name="survey_background_none">No background image</string>
+    <string name="survey_create">Create</string>
+    <string name="survey_cancel">Cancel</string>
+
+    <!-- Survey detail -->
+    <string name="survey_back">Back</string>
+    <string name="survey_export_csv">Export CSV</string>
+    <string name="survey_export_png">Export PNG</string>
+    <string name="survey_sampling_on">Sampling: tap the map to record a point</string>
+    <string name="survey_status_target">Target: %1$s</string>
+    <string name="survey_status_target_none">Target: strongest AP</string>
+    <string name="survey_status_rssi">%1$d dBm</string>
+    <string name="survey_status_rssi_none">not visible</string>
+    <string name="survey_target_not_visible">Target network is not currently visible; move closer or wait for a scan.</string>
+    <string name="survey_hint_few_points">Add at least 3 points to build a meaningful heatmap.</string>
+    <string name="survey_delete_point_title">Delete point?</string>
+    <string name="survey_delete_point_message">Remove this sample point?</string>
+    <string name="survey_delete_point_confirm">Delete</string>
+    <string name="survey_legend_strong">Strong</string>
+    <string name="survey_legend_weak">Weak</string>
+</resources>

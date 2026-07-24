@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="scanner_last_updated">Last updated %1$s</string>
+    <string name="scanner_last_updated_never">Not yet scanned</string>
+    <string name="scanner_refresh">Refresh scan</string>
+    <string name="scanner_throttled">Android limits how often apps can scan. These results may be cached.</string>
+    <string name="scanner_wifi_off">Wi-Fi is turned off. Turn it on to see nearby networks.</string>
+
+    <string name="scanner_filter_all">All</string>
+    <string name="scanner_filter_2_4">2.4 GHz</string>
+    <string name="scanner_filter_5">5 GHz</string>
+    <string name="scanner_filter_6">6 GHz</string>
+
+    <string name="scanner_empty">No Wi-Fi networks found.</string>
+
+    <!-- %1$d = RSSI in dBm -->
+    <string name="scanner_rssi">%1$d dBm</string>
+    <!-- %1$s = channel, %2$s = band label -->
+    <string name="scanner_channel_band">Ch %1$s · %2$s</string>
+    <!-- %1$d = channel width in MHz -->
+    <string name="scanner_width">%1$d MHz</string>
+    <string name="scanner_channel_unknown">?</string>
+</resources>
